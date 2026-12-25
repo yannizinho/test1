@@ -5,7 +5,7 @@
    ============================================================ */
 self.BRANDING = {
   // Raise this number every time you change anything in this folder.
-  version: 1,
+  version: 2,
 
   // Shown inside the app and under the Home Screen icon.
   name: "Exodus",
