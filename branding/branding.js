@@ -11,7 +11,7 @@ self.BRANDING = {
   name: "Exodus",
 
   // Logo inside the app. File in this folder (SVG or PNG, transparent).
-  logo: "logo.svg",
+  logo: "logo.png",
 
   // Brand colours, as 6-digit hex values.
   primaryColor: "#5B74FF",
