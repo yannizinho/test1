@@ -1,7 +1,7 @@
 {
-  "name": "Halvane",
-  "short_name": "Halvane",
-  "description": "A fictional demo wallet for roleplay. Holds no real funds.",
+  "name": "Exodus",
+  "short_name": "Exodus",
+  "description": "Exodus is a self-custody cryptocurrency wallet that lets you securely manage, buy, sell, send, receive and exchange cryptocurrencies, all through an intuitive and beautifully designed interface.",
   "id": "../",
   "start_url": "../",
   "scope": "../",
