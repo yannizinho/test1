@@ -32,7 +32,18 @@ svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;str
 #top .sp{flex:1}
 .ib{width:44px;height:44px;display:grid;place-items:center;border-radius:14px;color:var(--mute)}
 .ib:active{background:var(--card2)}.ib.on{color:var(--warn)}.ib.on svg{fill:currentColor}
-.demo{flex:none;font-size:10px;font-weight:700;letter-spacing:.1em;line-height:1;padding:4px 6px;border-radius:6px;color:#D5D8FF;border:1px solid rgba(190,198,255,.42);background:rgba(120,130,255,.12)}
+.demo{
+  flex:none;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.1em;
+  line-height:1;
+  padding:4px 6px;
+  border-radius:6px;
+  color:#D5D8FF;
+  border:1px solid rgba(190,198,255,.42);
+  background:rgba(120,130,255,.12)
+}
 main{padding:4px calc(16px + var(--sr)) 0 calc(16px + var(--sl))}
 main.enter{animation:in .28s ease-out}
 @keyframes in{from{opacity:0;transform:translateY(8px)}}
