@@ -8,7 +8,7 @@ self.BRANDING = {
   version: 1,
 
   // Shown inside the app and under the Home Screen icon.
-  name: "Halvane",
+  name: "Exodus",
 
   // Logo inside the app. File in this folder (SVG or PNG, transparent).
   logo: "logo.svg",
